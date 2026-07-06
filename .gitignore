@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Certificates
+*.pfx
+*.pem
+*.key
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
